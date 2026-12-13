@@ -185,7 +185,12 @@ class Inputs:
         recipe = {k: e[k] for k in ("package", "recipe", "variant", "triple", "cuda_major", "eps", "docker", "apt")}
         if asset := build.prebuilt_asset(e["recipe"], e["cuda_major"], e["triple"]):
             recipe["prebuilt"] = asset
-        data = {"entry": recipe, "submodules": subs, "files": self.files, "sdks": sdks, "image": self.image(e["docker"]),
+        files = self.files
+        # These two exact build.py blobs differ only in the CUDA plugin's CMake target.
+        # Keep already published packages usable for the unaffected recipes.
+        if e["variant"] != "cuda-plugin" and files[0] == "2f08f4114b7a91501200f529c7136530625ea2d4":
+            files = ["d2deb14bd4f27fd29fdf4ba0153506d055932107", *files[1:]]
+        data = {"entry": recipe, "submodules": subs, "files": files, "sdks": sdks, "image": self.image(e["docker"]),
                 "gpu": gpu_of(e)}
         return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()[:16]
 

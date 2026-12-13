@@ -433,7 +433,7 @@ def ort_variant(job: Job, src: Path) -> tuple[list[str], Callable[[Job, Path], N
         return ["--android", "--android_sdk_path", sdk_path, "--android_ndk_path", job.sdks["android-ndk"],
                 "--android_abi", ANDROID_ABI[job.triple], *eps_flags(job)], None
     if v == "cuda-plugin":
-        flags = cuda_flags(job) + ["--target", "onnxruntime_providers_cuda",
+        flags = cuda_flags(job) + ["--target", "onnxruntime_providers_cuda_plugin",
                                    "--cmake_extra_defines", "onnxruntime_BUILD_CUDA_EP_AS_PLUGIN=ON"]
         if job.os == "windows":
             # The plugin target passes /bigobj only to the CUDA host compiler, but cudnn_flash_attention.cc needs it
