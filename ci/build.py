@@ -439,7 +439,7 @@ def ort_variant(job: Job, src: Path) -> tuple[list[str], Callable[[Job, Path], N
             # The plugin target passes /bigobj only to the CUDA host compiler, but cudnn_flash_attention.cc needs it
             # too (C1128); ORT's build.py sets CMAKE_CXX_FLAGS itself, so add it to the Release flags (MSVC defaults)
             release_flags = "/O2 /Ob2 /DNDEBUG /bigobj"
-            if job.cuda_major == "13":
+            if job.cuda_major == "13" and job.triple == "aarch64-pc-windows-msvc":
                 # cuRAND still uses double4 in its device headers. CUDA 13 provides this
                 # opt-out for the legacy vector deprecation diagnosed by MSVC as C4996.
                 macro = "__NV_NO_VECTOR_DEPRECATION_DIAG"

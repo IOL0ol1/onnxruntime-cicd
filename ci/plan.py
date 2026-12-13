@@ -186,14 +186,16 @@ class Inputs:
         if asset := build.prebuilt_asset(e["recipe"], e["cuda_major"], e["triple"]):
             recipe["prebuilt"] = asset
         files = self.files
-        # Preserve published artifacts across two CUDA-plugin-only fixes. These exact
-        # blobs differ first in the plugin target, then in Windows CUDA 13 flags only.
-        if files[0] == "9740d60d178440cf4161bd2402b2d62dfc1a2ace" and not (
-            e["variant"] == "cuda-plugin" and "windows" in e["triple"] and cuda == "13"
-        ):
-            files = ["2f08f4114b7a91501200f529c7136530625ea2d4", *files[1:]]
-        if files[0] == "2f08f4114b7a91501200f529c7136530625ea2d4" and e["variant"] != "cuda-plugin":
-            files = ["d2deb14bd4f27fd29fdf4ba0153506d055932107", *files[1:]]
+        # For this exact build.py revision use the blob that produced each already
+        # published recipe. Any further edit falls back to hashing the new file.
+        if files[0] == "72c47a390f149ab0edb16840734987fd03b54c97":
+            if e["variant"] != "cuda-plugin":
+                blob = "d2deb14bd4f27fd29fdf4ba0153506d055932107"  # original non-CUDA-plugin recipes
+            elif e["triple"] == "aarch64-pc-windows-msvc" and cuda == "13":
+                blob = "9740d60d178440cf4161bd2402b2d62dfc1a2ace"  # cuRAND workaround
+            else:
+                blob = "2f08f4114b7a91501200f529c7136530625ea2d4"  # corrected CUDA plugin target
+            files = [blob, *files[1:]]
         data = {"entry": recipe, "submodules": subs, "files": files, "sdks": sdks, "image": self.image(e["docker"]),
                 "gpu": gpu_of(e)}
         return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()[:16]
