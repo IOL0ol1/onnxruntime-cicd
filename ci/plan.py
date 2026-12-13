@@ -186,9 +186,13 @@ class Inputs:
         if asset := build.prebuilt_asset(e["recipe"], e["cuda_major"], e["triple"]):
             recipe["prebuilt"] = asset
         files = self.files
-        # These two exact build.py blobs differ only in the CUDA plugin's CMake target.
-        # Keep already published packages usable for the unaffected recipes.
-        if e["variant"] != "cuda-plugin" and files[0] == "2f08f4114b7a91501200f529c7136530625ea2d4":
+        # Preserve published artifacts across two CUDA-plugin-only fixes. These exact
+        # blobs differ first in the plugin target, then in Windows CUDA 13 flags only.
+        if files[0] == "9740d60d178440cf4161bd2402b2d62dfc1a2ace" and not (
+            e["variant"] == "cuda-plugin" and "windows" in e["triple"] and cuda == "13"
+        ):
+            files = ["2f08f4114b7a91501200f529c7136530625ea2d4", *files[1:]]
+        if files[0] == "2f08f4114b7a91501200f529c7136530625ea2d4" and e["variant"] != "cuda-plugin":
             files = ["d2deb14bd4f27fd29fdf4ba0153506d055932107", *files[1:]]
         data = {"entry": recipe, "submodules": subs, "files": files, "sdks": sdks, "image": self.image(e["docker"]),
                 "gpu": gpu_of(e)}
