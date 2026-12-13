@@ -1,0 +1,55 @@
+[submodule "onnxruntime-ep-tensorrt"]
+	path = onnxruntime-ep-tensorrt
+	url = https://github.com/onnxruntime/onnxruntime-ep-tensorrt.git
+	shallow = true
+	branch = main
+[submodule "onnxruntime-ep-amdgpu"]
+	path = onnxruntime-ep-amdgpu
+	url = https://github.com/onnxruntime/onnxruntime-ep-amdgpu.git
+	shallow = true
+	branch = main
+[submodule "onnxruntime-ep-mlx"]
+	path = onnxruntime-ep-mlx
+	url = https://github.com/onnxruntime/onnxruntime-ep-mlx.git
+	shallow = true
+	branch = main
+[submodule "nvidia-tensorrt-rtx-ep"]
+	path = nvidia-tensorrt-rtx-ep
+	url = https://github.com/NVIDIA/TensorRT-RTX-EP-ABI.git
+	shallow = true
+	branch = main
+[submodule "onnxruntime"]
+	path = onnxruntime
+	url = https://github.com/microsoft/onnxruntime.git
+	branch = main
+	shallow = true
+[submodule "onnxruntime-qnn"]
+	path = onnxruntime-qnn
+	url = https://github.com/onnxruntime/onnxruntime-qnn.git
+	shallow = true
+	branch = main
+[submodule "deps/amdmigraphx"]
+	path = deps/amdmigraphx
+	url = https://github.com/ROCm/AMDMIGraphX.git
+	branch = develop
+	shallow = true
+[submodule "onnxruntime-ep-openvino"]
+	path = onnxruntime-ep-openvino
+	url = https://github.com/onnxruntime/onnxruntime-ep-openvino.git
+	branch = main
+	shallow = true
+[submodule "onnxruntime-ep-neuropilot"]
+	path = onnxruntime-ep-neuropilot
+	url = https://github.com/onnxruntime/onnxruntime-ep-neuropilot.git
+	branch = main
+	shallow = true
+[submodule "onnxruntime-ep-telum"]
+	path = onnxruntime-ep-telum
+	url = https://github.com/IBM/onnxruntime-ep-telum.git
+	branch = main
+	shallow = true
+[submodule "onnxruntime-ep-iree"]
+	path = onnxruntime-ep-iree
+	url = https://github.com/iree-org/onnxruntime-ep-iree.git
+	branch = main
+	shallow = true

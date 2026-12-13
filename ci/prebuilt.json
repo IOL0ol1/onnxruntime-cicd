@@ -1,0 +1,315 @@
+{
+  "ep-nv-tensorrt-rtx/cu12/x86_64-unknown-linux-gnu": {
+    "url": "https://github.com/NVIDIA/TensorRT-RTX-EP-ABI/releases/download/v0.5.1/TensorRT-RTX-EP-ABI-v0.5.1-cu12-linux-x86_64.zip",
+    "sha256": "44c0ef186be861564979ff5dd98b5988fa2e9b25e64472c4cfbbca0c567f5adf",
+    "library": "libonnxruntime_providers_nv_tensorrt_rtx.so",
+    "runtime": {
+      "tensorrt-rtx": "1.8.1.40",
+      "cuda": "12.9.1"
+    },
+    "files": {
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu12-linux-x86_64/libonnxruntime_providers_nv_tensorrt_rtx.so": "lib/libonnxruntime_providers_nv_tensorrt_rtx.so",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu12-linux-x86_64/LICENSE": "LICENSE",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu12-linux-x86_64/ThirdPartyNotices.txt": "ThirdPartyNotices.txt",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu12-linux-x86_64/GIT_COMMIT_ID": "GIT_COMMIT_ID",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu12-linux-x86_64/tensorrt_rtx_provider_options.h": "include/tensorrt_rtx_provider_options.h"
+    }
+  },
+  "ep-nv-tensorrt-rtx/cu12/x86_64-pc-windows-msvc": {
+    "url": "https://github.com/NVIDIA/TensorRT-RTX-EP-ABI/releases/download/v0.5.1/TensorRT-RTX-EP-ABI-v0.5.1-cu12.zip",
+    "sha256": "c4cd7ef036fec6c60fecb38336d056ac157563986db5270d2ddffbf1b288b1ba",
+    "library": "onnxruntime_providers_nv_tensorrt_rtx.dll",
+    "runtime": {
+      "tensorrt-rtx": "1.8.1.40",
+      "cuda": "12.9.1"
+    },
+    "files": {
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu12/onnxruntime_providers_nv_tensorrt_rtx.dll": "bin/onnxruntime_providers_nv_tensorrt_rtx.dll",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu12/LICENSE": "LICENSE",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu12/ThirdPartyNotices.txt": "ThirdPartyNotices.txt",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu12/GIT_COMMIT_ID": "GIT_COMMIT_ID",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu12/tensorrt_rtx_provider_options.h": "include/tensorrt_rtx_provider_options.h"
+    }
+  },
+  "ep-nv-tensorrt-rtx/cu13/x86_64-unknown-linux-gnu": {
+    "url": "https://github.com/NVIDIA/TensorRT-RTX-EP-ABI/releases/download/v0.5.1/TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-x86_64.zip",
+    "sha256": "e1e2502beee8a588dbe7c75ad0054da093dc26ae623f0b4ed275c7db9dd9af59",
+    "library": "libonnxruntime_providers_nv_tensorrt_rtx.so",
+    "runtime": {
+      "tensorrt-rtx": "1.8.1.40",
+      "cuda": "13.5.0"
+    },
+    "files": {
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-x86_64/libonnxruntime_providers_nv_tensorrt_rtx.so": "lib/libonnxruntime_providers_nv_tensorrt_rtx.so",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-x86_64/LICENSE": "LICENSE",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-x86_64/ThirdPartyNotices.txt": "ThirdPartyNotices.txt",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-x86_64/GIT_COMMIT_ID": "GIT_COMMIT_ID",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-x86_64/tensorrt_rtx_provider_options.h": "include/tensorrt_rtx_provider_options.h"
+    }
+  },
+  "ep-nv-tensorrt-rtx/cu13/aarch64-unknown-linux-gnu": {
+    "url": "https://github.com/NVIDIA/TensorRT-RTX-EP-ABI/releases/download/v0.5.1/TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-aarch64.zip",
+    "sha256": "8739805833152831d1a441236b1157f98e3e68a2c9fdc6be2f5207d58c9dcc9c",
+    "library": "libonnxruntime_providers_nv_tensorrt_rtx.so",
+    "runtime": {
+      "tensorrt-rtx": "1.8.1.40",
+      "cuda": "13.5.0"
+    },
+    "files": {
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-aarch64/libonnxruntime_providers_nv_tensorrt_rtx.so": "lib/libonnxruntime_providers_nv_tensorrt_rtx.so",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-aarch64/LICENSE": "LICENSE",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-aarch64/ThirdPartyNotices.txt": "ThirdPartyNotices.txt",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-aarch64/GIT_COMMIT_ID": "GIT_COMMIT_ID",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-linux-aarch64/tensorrt_rtx_provider_options.h": "include/tensorrt_rtx_provider_options.h"
+    }
+  },
+  "ep-nv-tensorrt-rtx/cu13/x86_64-pc-windows-msvc": {
+    "url": "https://github.com/NVIDIA/TensorRT-RTX-EP-ABI/releases/download/v0.5.1/TensorRT-RTX-EP-ABI-v0.5.1-cu13.zip",
+    "sha256": "49f54ecaf29b97b2af942cb3e75c7cc72eb565b558fb608a999b0a607a52b25d",
+    "library": "onnxruntime_providers_nv_tensorrt_rtx.dll",
+    "runtime": {
+      "tensorrt-rtx": "1.8.1.40",
+      "cuda": "13.5.0"
+    },
+    "files": {
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13/onnxruntime_providers_nv_tensorrt_rtx.dll": "bin/onnxruntime_providers_nv_tensorrt_rtx.dll",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13/LICENSE": "LICENSE",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13/ThirdPartyNotices.txt": "ThirdPartyNotices.txt",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13/GIT_COMMIT_ID": "GIT_COMMIT_ID",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13/tensorrt_rtx_provider_options.h": "include/tensorrt_rtx_provider_options.h"
+    }
+  },
+  "ep-nv-tensorrt-rtx/cu13/aarch64-pc-windows-msvc": {
+    "url": "https://github.com/NVIDIA/TensorRT-RTX-EP-ABI/releases/download/v0.5.1/TensorRT-RTX-EP-ABI-v0.5.1-cu13-win-arm64.zip",
+    "sha256": "7ca5c96fdae346fc68b7e6960b33be8f05e3cf10e05861bc79c98f680809a502",
+    "library": "onnxruntime_providers_nv_tensorrt_rtx.dll",
+    "runtime": {
+      "tensorrt-rtx": "1.8.1.40",
+      "cuda": "13.5.0"
+    },
+    "files": {
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-win-arm64/onnxruntime_providers_nv_tensorrt_rtx.dll": "bin/onnxruntime_providers_nv_tensorrt_rtx.dll",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-win-arm64/LICENSE": "LICENSE",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-win-arm64/ThirdPartyNotices.txt": "ThirdPartyNotices.txt",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-win-arm64/GIT_COMMIT_ID": "GIT_COMMIT_ID",
+      "TensorRT-RTX-EP-ABI-v0.5.1-cu13-win-arm64/tensorrt_rtx_provider_options.h": "include/tensorrt_rtx_provider_options.h"
+    }
+  },
+  "ep-neuropilot/aarch64-linux-android": {
+    "url": "https://github.com/onnxruntime/onnxruntime-ep-neuropilot/releases/download/v0.4.0/onnxruntime-ep-neuropilot-v0.4.0-android-arm64-v8a.tar.gz",
+    "sha256": "1ec0c56c0aa77c4ff35735c8a110fb169919eb0ac291a5bdf76e66a5120acbbb",
+    "library": "libonnxruntime_providers_neuropilot.so",
+    "runtime": {
+      "neuron-op-capability": "0.4.0"
+    },
+    "files": {
+      "onnxruntime-ep-neuropilot-v0.4.0-android-arm64-v8a/libonnxruntime_providers_neuropilot.so": "lib/libonnxruntime_providers_neuropilot.so"
+    },
+    "companions": [
+      {
+        "url": "https://raw.githubusercontent.com/onnxruntime/onnxruntime-ep-neuropilot/v0.4.0/LICENSE",
+        "sha256": "d25deed12d803f6c973597348627b1939e2d19bbc28fda83c93ea0cde44702da",
+        "target": "LICENSE"
+      }
+    ]
+  },
+  "ep-neuropilot/aarch64-unknown-linux-gnu": {
+    "url": "https://github.com/onnxruntime/onnxruntime-ep-neuropilot/releases/download/v0.4.0/onnxruntime-ep-neuropilot-v0.4.0-linux-aarch64.tar.gz",
+    "sha256": "b59130108954330d2847762d355a02b5075a30e087441d6dadde160d57bccc9b",
+    "library": "libonnxruntime_providers_neuropilot.so",
+    "runtime": {
+      "neuron-op-capability": "0.4.0"
+    },
+    "files": {
+      "onnxruntime-ep-neuropilot-v0.4.0-linux-aarch64/libonnxruntime_providers_neuropilot.so": "lib/libonnxruntime_providers_neuropilot.so"
+    },
+    "companions": [
+      {
+        "url": "https://raw.githubusercontent.com/onnxruntime/onnxruntime-ep-neuropilot/v0.4.0/LICENSE",
+        "sha256": "d25deed12d803f6c973597348627b1939e2d19bbc28fda83c93ea0cde44702da",
+        "target": "LICENSE"
+      }
+    ]
+  },
+  "ep-qnn/aarch64-unknown-linux-gnu": {
+    "url": "https://github.com/onnxruntime/onnxruntime-qnn/releases/download/v2.9.0/onnxruntime-qnn-2.9.0-linux-aarch64.tgz",
+    "sha256": "4fa9ea4ff9f26affb5c02d48eac784091fddb5a22890efffac8a2d3dc83b69c7",
+    "library": "libonnxruntime_providers_qnn.so",
+    "runtime": {
+      "qairt": "2.53.0.261127"
+    },
+    "files": {
+      "libonnxruntime_providers_qnn.so": "lib/libonnxruntime_providers_qnn.so",
+      "LICENSE": "LICENSE",
+      "Qualcomm_LICENSE.pdf": "Qualcomm_LICENSE.pdf",
+      "ThirdPartyNotices.txt": "ThirdPartyNotices.txt"
+    }
+  },
+  "ep-qnn/x86_64-unknown-linux-gnu": {
+    "url": "https://github.com/onnxruntime/onnxruntime-qnn/releases/download/v2.9.0/onnxruntime-qnn-2.9.0-linux-x64.tgz",
+    "sha256": "d04e6c98988471465b7911482f7da1e3fe4687221c0181869fe459cf4e3078ec",
+    "library": "libonnxruntime_providers_qnn.so",
+    "runtime": {
+      "qairt": "2.53.0.261127"
+    },
+    "files": {
+      "libonnxruntime_providers_qnn.so": "lib/libonnxruntime_providers_qnn.so",
+      "LICENSE": "LICENSE",
+      "Qualcomm_LICENSE.pdf": "Qualcomm_LICENSE.pdf",
+      "ThirdPartyNotices.txt": "ThirdPartyNotices.txt"
+    }
+  },
+  "ep-qnn/aarch64-pc-windows-msvc": {
+    "url": "https://github.com/onnxruntime/onnxruntime-qnn/releases/download/v2.9.0/onnxruntime-qnn-2.9.0-win-arm64.zip",
+    "sha256": "c70408d4334c453a2660134a1be492ba827581ad7a3edba7a14cadbe82c0c728",
+    "library": "onnxruntime_providers_qnn.dll",
+    "runtime": {
+      "qairt": "2.53.0.261127"
+    },
+    "files": {
+      "onnxruntime_providers_qnn.dll": "bin/onnxruntime_providers_qnn.dll",
+      "LICENSE": "LICENSE",
+      "Qualcomm_LICENSE.pdf": "Qualcomm_LICENSE.pdf",
+      "ThirdPartyNotices.txt": "ThirdPartyNotices.txt"
+    }
+  },
+  "ep-qnn/arm64x-pc-windows-msvc": {
+    "url": "https://github.com/onnxruntime/onnxruntime-qnn/releases/download/v2.9.0/onnxruntime-qnn-2.9.0-win-arm64x.zip",
+    "sha256": "68038f0ba2695568df4b837fde42c41e61ca98a31acaef0718d6dce45a9d4edd",
+    "library": "onnxruntime_providers_qnn.dll",
+    "runtime": {
+      "qairt": "2.53.0.261127"
+    },
+    "files": {
+      "onnxruntime_providers_qnn.dll": "bin/onnxruntime_providers_qnn.dll",
+      "LICENSE": "LICENSE",
+      "Qualcomm_LICENSE.pdf": "Qualcomm_LICENSE.pdf",
+      "ThirdPartyNotices.txt": "ThirdPartyNotices.txt"
+    }
+  },
+  "ep-qnn/arm64ec-pc-windows-msvc": {
+    "url": "https://github.com/onnxruntime/onnxruntime-qnn/releases/download/v2.9.0/onnxruntime-qnn-2.9.0-win-arm64x.zip",
+    "sha256": "68038f0ba2695568df4b837fde42c41e61ca98a31acaef0718d6dce45a9d4edd",
+    "library": "onnxruntime_providers_qnn.dll",
+    "runtime": {
+      "qairt": "2.53.0.261127"
+    },
+    "files": {
+      "onnxruntime_providers_qnn.dll": "bin/onnxruntime_providers_qnn.dll",
+      "LICENSE": "LICENSE",
+      "Qualcomm_LICENSE.pdf": "Qualcomm_LICENSE.pdf",
+      "ThirdPartyNotices.txt": "ThirdPartyNotices.txt"
+    }
+  },
+  "ep-qnn/x86_64-pc-windows-msvc": {
+    "url": "https://github.com/onnxruntime/onnxruntime-qnn/releases/download/v2.9.0/onnxruntime-qnn-2.9.0-win-x64.zip",
+    "sha256": "c3f479bfc7e05cfbb672c561fd886d69fa00ed39128761609339efa278008179",
+    "library": "onnxruntime_providers_qnn.dll",
+    "runtime": {
+      "qairt": "2.53.0.261127"
+    },
+    "files": {
+      "onnxruntime_providers_qnn.dll": "bin/onnxruntime_providers_qnn.dll",
+      "LICENSE": "LICENSE",
+      "Qualcomm_LICENSE.pdf": "Qualcomm_LICENSE.pdf",
+      "ThirdPartyNotices.txt": "ThirdPartyNotices.txt"
+    }
+  },
+  "ep-qnn/aarch64-linux-android": {
+    "url": "https://repo.maven.apache.org/maven2/com/qualcomm/qti/onnxruntime-android-qnn/2.9.0/onnxruntime-android-qnn-2.9.0.aar",
+    "sha256": "a232f448629c0207532193d72d16640c6f46eb5712cc5cdcfb63681278b2133a",
+    "library": "libonnxruntime_providers_qnn.so",
+    "runtime": {
+      "qairt": "2.53.0.261127"
+    },
+    "files": {
+      "jni/arm64-v8a/libonnxruntime_providers_qnn.so": "lib/libonnxruntime_providers_qnn.so"
+    },
+    "companions": [
+      {
+        "url": "https://raw.githubusercontent.com/onnxruntime/onnxruntime-qnn/v2.9.0/LICENSE",
+        "sha256": "f11e754f932564a0d8a9ad2c233bf671253dde137d3e2ef3082448bbe83e1764",
+        "target": "LICENSE"
+      }
+    ]
+  },
+  "ep-openvino/x86_64-unknown-linux-gnu": {
+    "url": "https://files.pythonhosted.org/packages/88/01/4e72a8a65b584f01d6e59eb453bae397b82b2e51df1b5c94efa05e17800b/onnxruntime_ep_openvino-1.8.1-py3-none-manylinux_2_28_x86_64.whl",
+    "sha256": "3832643158c8c187fcab6db661cde2a8c06a2b3559d95d0f2411ac0e51c5e924",
+    "library": "libonnxruntime_providers_openvino_plugin.so",
+    "runtime": {
+      "openvino": "2026.4.1"
+    },
+    "files": {
+      "onnxruntime_ep_openvino/libonnxruntime_providers_openvino_plugin.so": "lib/libonnxruntime_providers_openvino_plugin.so",
+      "onnxruntime_ep_openvino/third-party-programs.txt": "ThirdPartyNotices.txt"
+    },
+    "companions": [
+      {
+        "url": "https://raw.githubusercontent.com/onnxruntime/onnxruntime-ep-openvino/v1.8.1/LICENSE",
+        "sha256": "778a1886b77e24ec6e0b74872aaf91f8215790b09a0737188d4387b70b0cd51c",
+        "target": "LICENSE"
+      }
+    ]
+  },
+  "ep-openvino/x86_64-pc-windows-msvc": {
+    "url": "https://files.pythonhosted.org/packages/75/98/224ead07344390258ae0515ed285ba2951e9c1405f4507443a03bb7dd5c7/onnxruntime_ep_openvino-1.8.1-py3-none-win_amd64.whl",
+    "sha256": "1acd878be173b02bb8b953460f2f59b121e5f6e47ebc6aad490c0590cf6718fb",
+    "library": "onnxruntime_providers_openvino_plugin.dll",
+    "runtime": {
+      "openvino": "2026.4.1"
+    },
+    "files": {
+      "onnxruntime_ep_openvino/onnxruntime_providers_openvino_plugin.dll": "bin/onnxruntime_providers_openvino_plugin.dll",
+      "onnxruntime_ep_openvino/third-party-programs.txt": "ThirdPartyNotices.txt",
+      "onnxruntime_ep_openvino/openvino_runtime.manifest": "bin/openvino_runtime.manifest"
+    },
+    "companions": [
+      {
+        "url": "https://raw.githubusercontent.com/onnxruntime/onnxruntime-ep-openvino/v1.8.1/LICENSE",
+        "sha256": "778a1886b77e24ec6e0b74872aaf91f8215790b09a0737188d4387b70b0cd51c",
+        "target": "LICENSE"
+      }
+    ]
+  },
+  "ep-mlx/aarch64-apple-darwin": {
+    "url": "https://files.pythonhosted.org/packages/9c/70/ae1521f8aa9ac29ab22b248e524bdc4e0113bb347866e167c7ab8c11760b/onnxruntime_ep_mlx-0.31.2-py3-none-macosx_14_0_arm64.whl",
+    "sha256": "88b95d4ed81b2710e72c2acf89daeb0aabff5cccca5d36e7ec3d30a58dfbf53f",
+    "library": "libonnxruntime_mlx_ep.dylib",
+    "runtime": {},
+    "files": {
+      "onnxruntime_ep_mlx/libmlx.dylib": "lib/libmlx.dylib",
+      "onnxruntime_ep_mlx/libmlxc.dylib": "lib/libmlxc.dylib",
+      "onnxruntime_ep_mlx/libonnxruntime_mlx_ep.dylib": "lib/libonnxruntime_mlx_ep.dylib",
+      "onnxruntime_ep_mlx/mlx.metallib": "lib/mlx.metallib",
+      "onnxruntime_ep_mlx/NOTICE": "ThirdPartyNotices.txt"
+    },
+    "companions": [
+      {
+        "url": "https://files.pythonhosted.org/packages/77/24/7e5b7ed5d28abacab4577c7a8dd1fca6e9058504f5f95ae4333c09420e2e/mlx_metal-0.32.4-py3-none-macosx_14_0_arm64.whl",
+        "sha256": "8019b2db622599267d66cc168b2f0dbf5af929790a6c3b3913e00eabc42a7947",
+        "headers": {
+          "mlx/include/mlx/": "include/mlx"
+        },
+        "files": {
+          "mlx_metal-0.32.4.dist-info/licenses/LICENSE": "third_party_licenses/mlx/LICENSE"
+        }
+      },
+      {
+        "url": "https://codeload.github.com/ml-explore/mlx-c/tar.gz/57731b00e8bed710e0750e7356da9f18f8eb3e20",
+        "sha256": "55014245c4ba580c44a1e98a59c514c5e51732ad8f2485fb7ccc7781a17bac6f",
+        "headers": {
+          "mlx-c-57731b00e8bed710e0750e7356da9f18f8eb3e20/mlx/c/": "include/mlx/c"
+        },
+        "files": {
+          "mlx-c-57731b00e8bed710e0750e7356da9f18f8eb3e20/LICENSE": "third_party_licenses/mlx-c/LICENSE"
+        }
+      },
+      {
+        "url": "https://raw.githubusercontent.com/onnxruntime/onnxruntime-ep-mlx/v0.31.2/LICENSE",
+        "sha256": "dd7a32835dffaade95db6a59089bfc9c8be30a69df888ea6b5f20f6537f6d4ba",
+        "target": "LICENSE"
+      }
+    ]
+  }
+}
